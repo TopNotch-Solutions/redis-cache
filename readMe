@@ -1,0 +1,22 @@
+Step by step guide (windows)
+
+Installing
+https://github.com/microsoftarchive/redis/releases
+NB: set a max limit
+Configuration
+Install redis from githab repo above
+Press Win + R
+Type: sysdm.cpl
+Go to Advanced
+Click Environment Variables
+Under System variables → select Path
+Click Edit
+Click New
+Add:C:\Program Files\Redis
+Click OK everywhere 🔁 Restart Command Prompt
+Commands
+	
+Redis-cli -
+CONFIG SET maxmemory 512mb
+Exit or quit
+tes
